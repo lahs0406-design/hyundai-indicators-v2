@@ -499,10 +499,6 @@
   ],
   "kospi": [
     {
-      "ym": "20250415",
-      "val": 2477.41
-    },
-    {
       "ym": "20250416",
       "val": 2447.43
     },
@@ -2097,6 +2093,10 @@
     {
       "ym": "20261203",
       "val": 5518.27
+    },
+    {
+      "ym": "20261204",
+      "val": 5241.55
     }
   ],
   "houseprice": [
@@ -7875,12 +7875,22 @@
             "d": 2,
             "temp": 10.3,
             "rain": 0.0
+          },
+          {
+            "d": 3,
+            "temp": 8.9,
+            "rain": 10.2
+          },
+          {
+            "d": 4,
+            "temp": 5.6,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 9.8,
+        "avg_temp": 8.5,
         "max_temp": 10.3,
-        "total_rain": 0.0,
-        "rain_days": 0
+        "total_rain": 10.2,
+        "rain_days": 1
       }
     },
     "busan": {
@@ -12850,9 +12860,14 @@
             "d": 3,
             "temp": 15.5,
             "rain": 2.3
+          },
+          {
+            "d": 4,
+            "temp": 13.3,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 15.4,
+        "avg_temp": 14.9,
         "max_temp": 15.8,
         "total_rain": 3.7,
         "rain_days": 2
@@ -17835,9 +17850,14 @@
             "d": 3,
             "temp": 11.7,
             "rain": 0.1
+          },
+          {
+            "d": 4,
+            "temp": 9.1,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 11.3,
+        "avg_temp": 10.8,
         "max_temp": 12.2,
         "total_rain": 0.1,
         "rain_days": 1
@@ -27805,9 +27825,14 @@
             "d": 3,
             "temp": 11.7,
             "rain": 3.5
+          },
+          {
+            "d": 4,
+            "temp": 7.8,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 12.5,
+        "avg_temp": 11.3,
         "max_temp": 13.0,
         "total_rain": 3.5,
         "rain_days": 1
@@ -37770,12 +37795,22 @@
             "d": 2,
             "temp": 13.4,
             "rain": 0.0
+          },
+          {
+            "d": 3,
+            "temp": 13.9,
+            "rain": 3.0
+          },
+          {
+            "d": 4,
+            "temp": 11.8,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 14.7,
+        "avg_temp": 13.8,
         "max_temp": 16.0,
-        "total_rain": 0.0,
-        "rain_days": 0
+        "total_rain": 3.0,
+        "rain_days": 1
       }
     },
     "cheongju": {
