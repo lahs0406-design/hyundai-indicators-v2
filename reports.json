@@ -1,6 +1,18 @@
 {
   "hri": [
     {
+      "title": "수출 두 배인데 소비는 뒷걸음",
+      "date": "Wed, 09 Dec 2026 00:00:00",
+      "source": "gjdream.com",
+      "url": "http://www.gjdream.com/news/articleView.html?idxno=674997"
+    },
+    {
+      "title": "나라 살림 늘었지만 가계는 '뒷걸음'",
+      "date": "Tue, 08 Dec 2026 17:30:00",
+      "source": "newstomato.com",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323438&inflow=N"
+    },
+    {
       "title": "경상흑자 4.3배 늘어도 가계 실질소득 2.1% 감소⋯반도체 낙수효과 한계",
       "date": "Tue, 08 Dec 2026 16:01:00",
       "source": "n.news.naver.com",
@@ -47,142 +59,124 @@
       "date": "Tue, 01 Dec 2026 06:00:00",
       "source": "n.news.naver.com",
       "url": "https://www.khan.co.kr/article/202612010600091"
-    },
-    {
-      "title": "트럼프, 관세 압박 재개...북, 전술핵 위협 노골화",
-      "date": "Sat, 28 Nov 2026 10:28:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.ytn.co.kr/_ln/0104_202611281028306733"
-    },
-    {
-      "title": "\"수출 1조달러? 그게 무슨 소용!\"…나라만 부자, 국민은 가난",
-      "date": "Fri, 27 Nov 2026 13:31:00",
-      "source": "n.news.naver.com",
-      "url": "https://news.jtbc.co.kr/article/NB12330159?influxDiv=NAVER"
     }
   ],
   "kdi": [
     {
-      "title": "경제는 성장하는데 가계는 제자리…韓 경제 ‘K자형’ 양극화",
-      "date": "Tue, 08 Dec 2026 16:12:00",
-      "source": "kukinews.com",
-      "url": "https://www.kukinews.com/article/view/kuk202612080148?mtm_campaign=naver"
-    },
-    {
-      "title": "'스케일업 팁스' 지원기업 매출 30% 더 늘어…“실증·첫 구매·후속투자...",
-      "date": "Tue, 08 Dec 2026 16:01:00",
+      "title": "경제계 \"성장할수록 규제 늘고 지원 줄어\"…정부, 기업 성장 지원 강화",
+      "date": "Wed, 09 Dec 2026 16:19:00",
       "source": "n.news.naver.com",
-      "url": "https://www.etnews.com/20261208000243"
+      "url": "https://www.news1.kr/industry/general-industry/6381433"
     },
     {
-      "title": "경상흑자 4.3배 늘어도 가계 실질소득 2.1% 감소⋯반도체 낙수효과 한계",
-      "date": "Tue, 08 Dec 2026 16:01:00",
+      "title": "이상일 용인시장, 경강선 연장 '추가검토 아닌 신규사업으로'…국토부 ...",
+      "date": "Wed, 09 Dec 2026 16:18:00",
+      "source": "fieldnews.kr",
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33776"
+    },
+    {
+      "title": "S&P \"내년 韓 성장률, 3.0% 그칠 것\"⋯한은·KDI 낙관론에 반기",
+      "date": "Wed, 09 Dec 2026 16:06:00",
+      "source": "etoday.co.kr",
+      "url": "https://www.etoday.co.kr/news/view/2658907"
+    },
+    {
+      "title": "[단독] 신분당선 연장 발목 잡은 보광역…한남뉴타운에 연내 합의 '최후...",
+      "date": "Wed, 09 Dec 2026 15:52:00",
+      "source": "newspim.com",
+      "url": "https://www.newspim.com/news/view/20261209000941"
+    },
+    {
+      "title": "ADB, 내년 한국 성장률 3.2% 전망…AI 의존도 '위험 요인'",
+      "date": "Wed, 09 Dec 2026 15:44:00",
+      "source": "shinailbo.co.kr",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093224"
+    },
+    {
+      "title": "'어린이 치료 특화' 울산의료원 예타 면제 도전…2031년 개원 목표",
+      "date": "Wed, 09 Dec 2026 15:44:00",
       "source": "n.news.naver.com",
-      "url": "http://www.inews24.com/view/2035095"
+      "url": "https://www.news1.kr/local/ulsan/6381371"
     },
     {
-      "title": "환경 훼손 비판 '인천 봉오~경명대로 건설사업', 묘역 갈등까지 '첩첩산...",
-      "date": "Tue, 08 Dec 2026 15:56:00",
-      "source": "incheontoday.com",
-      "url": "https://www.incheontoday.com/news/articleView.html?idxno=327457"
+      "title": "대기업 등극 100곳, 원위치 430곳…재계 \"규모별 계단식 규제 손봐야\"",
+      "date": "Wed, 09 Dec 2026 15:36:00",
+      "source": "n.news.naver.com",
+      "url": "https://view.asiae.co.kr/article/2026120915363138702"
     },
     {
-      "title": "10월 경상수지 503.6억달러 흑자 ‘역대 2위’…소비·청년 고용은 뒷걸...",
-      "date": "Tue, 08 Dec 2026 14:56:00",
+      "title": "[이상기후 청구서]난방비 아꼈다고 좋아했더니…내년 밥상 물가 더 걱정",
+      "date": "Wed, 09 Dec 2026 15:12:00",
       "source": "segyebiz.com",
-      "url": "http://www.segyebiz.com/newsView/20261208510955?OutUrl=naver"
+      "url": "http://www.segyebiz.com/newsView/20261209511541?OutUrl=naver"
     },
     {
-      "title": "KDI \"반도체 수출은 급증, 소비는 뒷걸음\"...한국 경제 양극화 심화",
-      "date": "Tue, 08 Dec 2026 14:30:00",
-      "source": "ppss.kr",
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=325492"
-    },
-    {
-      "title": "중동전쟁 장기화에도 원유 수급 개선...산업부, \"원유 85%·나프타 수요...",
-      "date": "Tue, 08 Dec 2026 13:32:00",
-      "source": "joongangenews.com",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569663"
-    },
-    {
-      "title": "KDI \"韓 경제, AI 인프라 투자 중심 경기 확장 지속\"",
-      "date": "Tue, 08 Dec 2026 12:58:00",
-      "source": "newsworks.co.kr",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905934"
-    },
-    {
-      "title": "KDI \"AI 인프라 중심 경기 확장 국면이지만…소비 개선세 약화\"",
-      "date": "Tue, 08 Dec 2026 12:02:00",
-      "source": "news.einfomax.co.kr",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448536"
-    },
-    {
-      "title": "KDI도 \"경기 확장\"…소비는 \"회복세 약화\", 정부 '완만한 개선'과 다른 ...",
-      "date": "Tue, 08 Dec 2026 12:00:00",
-      "source": "n.news.naver.com",
-      "url": "http://www.inews24.com/view/2034944"
+      "title": "[T나는 경제] 올해 1인당 GNI 4만5천달러...3분기 명목GDP 성장 47년만 최...",
+      "date": "Wed, 09 Dec 2026 12:18:00",
+      "source": "tjb.co.kr",
+      "url": "https://www.tjb.co.kr/news05/bodo/view/id/107071"
     }
   ],
   "bok": [
     {
-      "title": "[토크人사이드] 최상수 대구신보 이사장 “대구 경제의 지속 가능한 성...",
-      "date": "Tue, 08 Dec 2026 16:56:00",
-      "source": "yeongnam.com",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261208029404728"
+      "title": "반도체 호황에도 더딘 고용…GDP 증가분 임금 몫은 17%",
+      "date": "Wed, 09 Dec 2026 16:20:00",
+      "source": "asiatoday.co.kr",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003692"
     },
     {
-      "title": "그린스펀의 ‘속옷 지수’와 2027년 한국 경제 [아침햇발]",
-      "date": "Tue, 08 Dec 2026 16:28:00",
+      "title": "'슈퍼 목요일' 앞둔 코스피, 1.27% 내린 5260.88…외인·기관 '팔자'",
+      "date": "Wed, 09 Dec 2026 15:59:00",
       "source": "n.news.naver.com",
-      "url": "https://www.hani.co.kr/arti/opinion/column/1291053.html"
+      "url": "https://www.kado.net/news/articleView.html?idxno=2090279"
     },
     {
-      "title": "[이브닝컷] 아침엔 급락, 퇴근길엔 반등···시선은 FOMC·브로드컴",
-      "date": "Tue, 08 Dec 2026 16:18:00",
-      "source": "womaneconomy.co.kr",
-      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262080"
+      "title": "코스피 5,260선 후퇴·1.27% 하락 마감…삼성전자·SK하이닉스 약세에 외...",
+      "date": "Wed, 09 Dec 2026 15:44:00",
+      "source": "jemin.com",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=850947"
     },
     {
-      "title": "주택산업연구원, 전국 아파트 분양전망지수 72.9…4개월 연속 하락",
-      "date": "Tue, 08 Dec 2026 16:06:00",
-      "source": "sateconomy.co.kr",
-      "url": "https://sateconomy.co.kr/news/view/1065595421101415"
+      "title": "대구경제포럼 300회···이창용 전 한은 총재, 한국 경제 과제 제언",
+      "date": "Wed, 09 Dec 2026 15:40:00",
+      "source": "seoulfn.com",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645362"
     },
     {
-      "title": "[이영의 넥스트 거버넌스] 〈33〉4.1% 성장의 착시와 이분법의 덫",
-      "date": "Tue, 08 Dec 2026 16:01:00",
+      "title": "3분기 명목 GDP 29.7% ‘껑충’… 근로자보수 비중은 16년만에 최저",
+      "date": "Wed, 09 Dec 2026 15:39:00",
       "source": "n.news.naver.com",
-      "url": "https://www.etnews.com/20261208000142"
+      "url": "https://www.sedaily.com/article/20124707?ref=naver"
     },
     {
-      "title": "美 금리 인상 유력…이미 6% 넘긴 변동형 주담대 더 오를까",
-      "date": "Tue, 08 Dec 2026 15:46:00",
-      "source": "ajunews.com",
-      "url": "https://www.ajunews.com/view/20261208151506992"
-    },
-    {
-      "title": "美 금리 인상 초읽기…한은 '독자적 긴축' 이어가나",
-      "date": "Tue, 08 Dec 2026 15:46:00",
-      "source": "ajunews.com",
-      "url": "https://www.ajunews.com/view/20261208134513538"
-    },
-    {
-      "title": "지갑 닫힌 대구, 대형소매점 9% 급감…내수 침체 골 깊어졌다",
-      "date": "Tue, 08 Dec 2026 15:36:00",
-      "source": "idaegu.com",
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=667593"
-    },
-    {
-      "title": "[신간] 한은 디지털화폐 실무자가 본 '블록체인과 돈의 본질'",
-      "date": "Tue, 08 Dec 2026 15:31:00",
+      "title": "\"원화 여전히 저평가...미 자본 유출에 수년 지속될 수도\"",
+      "date": "Wed, 09 Dec 2026 15:38:00",
       "source": "n.news.naver.com",
-      "url": "https://www.yna.co.kr/view/AKR20261208133100005?input=1195m"
+      "url": "https://www.ytn.co.kr/_ln/0104_202612091538359045"
     },
     {
-      "title": "[김성웅 돋보기] 기준금리 인상에 대한 적절한 대처 필요",
-      "date": "Tue, 08 Dec 2026 15:30:00",
-      "source": "kihoilbo.co.kr",
-      "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043458"
+      "title": "1995년 출범 21세기대구경제포럼 300차 세미나",
+      "date": "Wed, 09 Dec 2026 15:36:00",
+      "source": "hidomin.com",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733056"
+    },
+    {
+      "title": "반도체 호황인데 청년 취업 48개월째 감소… 내년에도 일자리 회복 더디...",
+      "date": "Wed, 09 Dec 2026 15:30:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.jibs.co.kr/news/articles/articlesDetail/68468?feed=na"
+    },
+    {
+      "title": "대구상의, 21세기대구경제포럼 300차 기념 세미나",
+      "date": "Wed, 09 Dec 2026 15:28:00",
+      "source": "taxtimes.co.kr",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278171"
+    },
+    {
+      "title": "\"환율, 한국 경상수지 흑자 규모 고려할 때 여전히 저평가\"...글로벌 신...",
+      "date": "Wed, 09 Dec 2026 15:28:00",
+      "source": "beyondpost.co.kr",
+      "url": "http://www.beyondpost.co.kr/view.php?ud=2026120915165570732aaae0046f_30"
     }
   ],
   "kiep": [
@@ -249,6 +243,12 @@
   ],
   "kif": [
     {
+      "title": "KTB컨퍼런스 \"WGBI 편입 마친 韓국채시장…투자 기반 확대·구조개선 과...",
+      "date": "Tue, 08 Dec 2026 18:40:00",
+      "source": "news.einfomax.co.kr",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448606"
+    },
+    {
       "title": "도널드 트럼프 관세·AI 쇼크...코스피 요동",
       "date": "Sun, 06 Dec 2026 10:04:00",
       "source": "breaknews.com",
@@ -301,13 +301,7 @@
       "date": "Mon, 16 Nov 2026 09:44:00",
       "source": "sisacast.kr",
       "url": "http://www.sisacast.kr/news/articleView.html?idxno=101954"
-    },
-    {
-      "title": "3분기 순이익 70% 급감…한투증권 ‘김성환호’ 험난한 겨울나기",
-      "date": "Fri, 13 Nov 2026 17:32:00",
-      "source": "ilyo.co.kr",
-      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513606"
     }
   ],
-  "updated": "2026.12.08 16:59"
+  "updated": "2026.12.09 16:20"
 }
