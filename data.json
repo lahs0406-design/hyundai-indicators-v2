@@ -499,10 +499,6 @@
   ],
   "kospi": [
     {
-      "ym": "20250421",
-      "val": 2488.42
-    },
-    {
       "ym": "20250422",
       "val": 2486.64
     },
@@ -2097,6 +2093,10 @@
     {
       "ym": "20261209",
       "val": 5260.88
+    },
+    {
+      "ym": "20261210",
+      "val": 5351.09
     }
   ],
   "houseprice": [
@@ -7910,12 +7910,17 @@
             "d": 9,
             "temp": 6.2,
             "rain": 0.1
+          },
+          {
+            "d": 10,
+            "temp": 4.0,
+            "rain": 11.7
           }
         ],
-        "avg_temp": 8.4,
+        "avg_temp": 7.9,
         "max_temp": 10.8,
-        "total_rain": 87.6,
-        "rain_days": 6
+        "total_rain": 99.3,
+        "rain_days": 7
       }
     },
     "busan": {
@@ -27960,12 +27965,17 @@
             "d": 9,
             "temp": 8.8,
             "rain": 8.8
+          },
+          {
+            "d": 10,
+            "temp": 7.5,
+            "rain": 9.0
           }
         ],
-        "avg_temp": 12.1,
+        "avg_temp": 11.7,
         "max_temp": 16.3,
-        "total_rain": 82.1,
-        "rain_days": 5
+        "total_rain": 91.1,
+        "rain_days": 6
       }
     },
     "daejeon": {
@@ -43005,12 +43015,17 @@
             "d": 9,
             "temp": 6.9,
             "rain": 7.1
+          },
+          {
+            "d": 10,
+            "temp": 6.1,
+            "rain": 10.8
           }
         ],
-        "avg_temp": 10.0,
+        "avg_temp": 9.6,
         "max_temp": 14.1,
-        "total_rain": 85.7,
-        "rain_days": 6
+        "total_rain": 96.5,
+        "rain_days": 7
       }
     }
   },
