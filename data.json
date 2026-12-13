@@ -17960,9 +17960,14 @@
             "d": 11,
             "temp": 7.6,
             "rain": 0.0
+          },
+          {
+            "d": 12,
+            "temp": 6.4,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 10.2,
+        "avg_temp": 9.9,
         "max_temp": 13.9,
         "total_rain": 128.0,
         "rain_days": 7
@@ -22985,9 +22990,14 @@
             "d": 11,
             "temp": 4.4,
             "rain": 0.0
+          },
+          {
+            "d": 12,
+            "temp": 2.5,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.8,
+        "avg_temp": 7.3,
         "max_temp": 11.1,
         "total_rain": 101.0,
         "rain_days": 6
@@ -43070,12 +43080,22 @@
             "d": 10,
             "temp": 6.1,
             "rain": 10.8
+          },
+          {
+            "d": 11,
+            "temp": 6.5,
+            "rain": 0.8
+          },
+          {
+            "d": 12,
+            "temp": 5.1,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 9.6,
+        "avg_temp": 8.9,
         "max_temp": 14.1,
-        "total_rain": 96.5,
-        "rain_days": 7
+        "total_rain": 97.3,
+        "rain_days": 8
       }
     }
   },
