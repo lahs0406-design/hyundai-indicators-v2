@@ -1,117 +1,82 @@
 {
   "dept": [
     {
-      "title": "내용증명 후 '환승' 이벤트...무신사·올리브영 갈등 2라운드",
-      "date": "Wed, 16 Dec 2026 19:00:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.ytn.co.kr/_ln/0102_202612161900363489",
-      "sub": ""
-    },
-    {
-      "title": "스타필드는 문 여는데 지하철은 언제?…이세리 서해구의원, 청라 교통대...",
-      "date": "Wed, 16 Dec 2026 18:40:00",
-      "source": "thepublic.kr",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=331896",
-      "sub": ""
-    },
-    {
-      "title": "CJ올리브영, 수출입은행과 상생협약… K뷰티 수출 중소기업에 '상생금융...",
-      "date": "Wed, 16 Dec 2026 18:36:00",
-      "source": "tournews21.com",
-      "url": "https://www.tournews21.com/news/articleView.html?idxno=150564",
-      "sub": ""
-    },
-    {
-      "title": "신세계百 강남점, 헤리터·토우메이 팝업스토어 선보여",
-      "date": "Wed, 16 Dec 2026 18:36:00",
-      "source": "tournews21.com",
-      "url": "https://www.tournews21.com/news/articleView.html?idxno=150559",
-      "sub": ""
-    },
-    {
-      "title": "무신사, 中 진출 1년만에 방문객 220만명 돌파",
-      "date": "Wed, 16 Dec 2026 18:22:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.fnnews.com/news/202612161821092610",
-      "sub": ""
-    },
-    {
-      "title": "올리브영, 국책은행과 손잡고 K뷰티 해외 진출 지원…상생금융 글로벌로...",
-      "date": "Wed, 16 Dec 2026 18:08:00",
-      "source": "megaeconomy.co.kr",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603994357027",
-      "sub": ""
-    },
-    {
-      "title": "무신사 중국 오프라인 매장 누적 방문객 220만 명 돌파, 진출 1년여 만",
-      "date": "Wed, 16 Dec 2026 18:08:00",
-      "source": "businesspost.co.kr",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454654",
-      "sub": ""
-    },
-    {
-      "title": "무신사, 중국 오프라인 매장 누적 방문객 220만명 돌파…현지 시장 공략...",
-      "date": "Wed, 16 Dec 2026 18:02:00",
-      "source": "1conomynews.co.kr",
-      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52146",
-      "sub": ""
-    },
-    {
-      "title": "이세리 서해구의원 \"'스타필드 역 없는 스타필드' 현실화 우려…청라 종...",
-      "date": "Wed, 16 Dec 2026 17:56:00",
-      "source": "joongdo.co.kr",
-      "url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005843",
-      "sub": ""
-    },
-    {
       "title": "정용진의 창고형 할인점 도전 결실…16년만 25호점, 핵심 성장축 도약",
       "date": "Wed, 16 Dec 2026 17:52:00",
       "source": "ezyeconomy.com",
       "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242956",
       "sub": ""
+    },
+    {
+      "title": "‘현백코어’의 힘…현대백화점 식품관 2030 매출 급증",
+      "date": "Wed, 16 Dec 2026 00:03:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.joongang.co.kr/article/25487858",
+      "sub": ""
+    },
+    {
+      "title": "백화점 찾는 MZ세대...현대백화점 식품관, '현백코어' 효과 톡톡",
+      "date": "Tue, 15 Dec 2026 17:52:00",
+      "source": "job-post.co.kr",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245498",
+      "sub": ""
+    },
+    {
+      "title": "‘현백코어’ 효과 봤다...현대百 식품관 2030 매출도 급증",
+      "date": "Tue, 15 Dec 2026 16:44:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.joongang.co.kr/article/25487747",
+      "sub": ""
+    },
+    {
+      "title": "롯데 타임빌라스 수성 공정률 50% 넘어…수성알파시티 정주 여건 개선 ...",
+      "date": "Tue, 15 Dec 2026 16:28:00",
+      "source": "hidomin.com",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733968",
+      "sub": ""
+    },
+    {
+      "title": "\"日 이세탄·英해러즈 나와\"...신세계 강남점 매출 4조 돌파",
+      "date": "Thu, 17 Dec 2026 11:54:00",
+      "source": "financialpost.co.kr",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307376",
+      "sub": ""
+    },
+    {
+      "title": "‘크리스마스와 신년 양띠 선물’ 파소티1956, 현대백화점 본점서 연말...",
+      "date": "Thu, 17 Dec 2026 11:50:00",
+      "source": "fashionbiz.co.kr",
+      "url": "https://www.fashionbiz.co.kr/article/231941",
+      "sub": ""
+    },
+    {
+      "title": "힐로웨이브, 성수 팝업 전시 '결을 읽는 사람들' 마무리…참여 작가들 ...",
+      "date": "Thu, 17 Dec 2026 11:50:00",
+      "source": "fashionbiz.co.kr",
+      "url": "https://www.fashionbiz.co.kr/article/231936",
+      "sub": ""
+    },
+    {
+      "title": "신세계 강남점, 국내 최초 '4조 백화점' 등극…세계 정상급 도약(종합)",
+      "date": "Thu, 17 Dec 2026 11:50:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.newsis.com/view/NISX20261217_0003913071",
+      "sub": ""
+    },
+    {
+      "title": "K-백화점의 새 역사 썼다…신세계 강남점, 국내 최초 '연매출 4조원' 금...",
+      "date": "Thu, 17 Dec 2026 11:48:00",
+      "source": "thefairnews.co.kr",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97979",
+      "sub": ""
     }
   ],
   "trend": [
-    {
-      "title": "김영란, 男배우 실명 저격 \"매력無, 재수없어..너무 싫다\" 험담 '갑론을...",
-      "date": "Wed, 16 Dec 2026 18:43:00",
-      "source": "m.entertain.naver.com",
-      "url": "http://www.osen.co.kr/article/G1112924201",
-      "sub": ""
-    },
-    {
-      "title": "롤렉스 3년 연속 1위! 2026년 시계 애호가들이 선택한 '명품 시계' 7",
-      "date": "Wed, 16 Dec 2026 18:32:00",
-      "source": "esquirekorea.co.kr",
-      "url": "https://www.esquirekorea.co.kr/article/1914956",
-      "sub": ""
-    },
-    {
-      "title": "\"저축해 본 적 없어\" 34기 영숙, 명품 착장만 1억 5000만원?",
-      "date": "Wed, 16 Dec 2026 18:16:00",
-      "source": "m.entertain.naver.com",
-      "url": "https://www.xportsnews.com/article/2229556",
-      "sub": ""
-    },
     {
       "title": "에이블리·4910, 겨울 패션 트렌드 ‘그래놀라 코어’ 부상",
       "date": "Wed, 16 Dec 2026 18:06:00",
       "source": "lawissue.co.kr",
       "url": "https://www.lawissue.co.kr/view.php?ud=202612161802276818204ead0791_12",
-      "sub": ""
-    },
-    {
-      "title": "“7000만원대 명품? 13만원인데” 김혜경 여사 손목시계 ‘품절 대란’",
-      "date": "Wed, 16 Dec 2026 17:47:00",
-      "source": "n.news.naver.com",
-      "url": "https://www.seoul.co.kr/news/economy/distribution/2026/12/16/20261216500317?wlog_tag3=naver",
-      "sub": ""
-    },
-    {
-      "title": "'70세' 김영란, 남자배우 실명 언급하더니 \"정말 매력 없는 남자\" [MHN:픽...",
-      "date": "Wed, 16 Dec 2026 16:49:00",
-      "source": "m.entertain.naver.com",
-      "url": "https://mhnse.com/news/articleView.html?idxno=1738941",
       "sub": ""
     },
     {
@@ -129,135 +94,177 @@
       "sub": ""
     },
     {
-      "title": "추운 겨울에도 연말 파티 드레스를 포기하지 마세요",
-      "date": "Wed, 16 Dec 2026 16:22:00",
-      "source": "elle.co.kr",
-      "url": "https://www.elle.co.kr/article/1914928",
+      "title": "\"日 이세탄·英해러즈 나와\"...신세계 강남점 매출 4조 돌파",
+      "date": "Thu, 17 Dec 2026 11:54:00",
+      "source": "financialpost.co.kr",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307376",
       "sub": ""
     },
     {
-      "title": "세대도 취향도 넘나든다…지그재그가 전망한 2027 패션 트렌드",
-      "date": "Wed, 16 Dec 2026 15:36:00",
-      "source": "segyebiz.com",
-      "url": "http://www.segyebiz.com/newsView/20261216514184?OutUrl=naver",
+      "title": "신세계 강남점, 국내 최초 '4조 백화점' 등극…세계 정상급 도약(종합)",
+      "date": "Thu, 17 Dec 2026 11:50:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.newsis.com/view/NISX20261217_0003913071",
+      "sub": ""
+    },
+    {
+      "title": "신세계 강남점, 국내 첫 '연 매출 4조 백화점'... 3조 돌파 3년 만에 새 ...",
+      "date": "Thu, 17 Dec 2026 11:48:00",
+      "source": "insight.co.kr",
+      "url": "https://www.insight.co.kr/news/586529",
+      "sub": ""
+    },
+    {
+      "title": "K-백화점의 새 역사 썼다…신세계 강남점, 국내 최초 '연매출 4조원' 금...",
+      "date": "Thu, 17 Dec 2026 11:48:00",
+      "source": "thefairnews.co.kr",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97979",
+      "sub": ""
+    },
+    {
+      "title": "크림, 쓰던 명품까지 거래 확대",
+      "date": "Thu, 17 Dec 2026 11:48:00",
+      "source": "ktnews.com",
+      "url": "http://www.ktnews.com/news/articleView.html?idxno=151007",
+      "sub": ""
+    },
+    {
+      "title": "신세계 강남점, 국내 첫 연매출 4조원 돌파…글로벌 백화점과 어깨 나란...",
+      "date": "Thu, 17 Dec 2026 11:38:00",
+      "source": "industrynews.co.kr",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91707",
+      "sub": ""
+    },
+    {
+      "title": "“7300만원 명품인 줄 알았는데” 가격 보고 ‘깜짝’…김혜경 여사 시...",
+      "date": "Thu, 17 Dec 2026 11:26:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.sedaily.com/article/20127871?ref=naver",
       "sub": ""
     }
   ],
   "rate": [
     {
-      "title": "전남광주 동구, 충장로의 시간과 기억을 잇는 '시소충장' 22일 개관",
-      "date": "Wed, 16 Dec 2026 19:08:00",
-      "source": "eroun.net",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=99119",
+      "title": "[똑똑한여행] 레고랜드, 노랑풍선, 모두투어, 하나투어, 마이리얼트립,...",
+      "date": "Wed, 16 Dec 2026 14:30:00",
+      "source": "ekn.kr",
+      "url": "https://www.ekn.kr/web/view.php?key=20261216026394061",
       "sub": ""
     },
     {
-      "title": "광안리해수욕장·드론쇼…‘한국 관광의 별’ 총리상",
-      "date": "Wed, 16 Dec 2026 19:07:00",
+      "title": "인천시, 관광객 173만 명 유치…외국인 관광객 300만 시대 연다",
+      "date": "Wed, 16 Dec 2026 08:14:00",
+      "source": "ic.newdaily.co.kr",
+      "url": "https://ic.newdaily.co.kr/site/data/html/2026/12/16/2026121650055.html",
+      "sub": ""
+    },
+    {
+      "title": "인천시, '인천관광 파트너스 데이' 성황리 개최",
+      "date": "Tue, 15 Dec 2026 15:36:00",
+      "source": "businesskorea.co.kr",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283794",
+      "sub": ""
+    },
+    {
+      "title": "시비 5억5000만원에 발목 잡힌 UN 국제포럼…성남시, 18년 만의 국내 개...",
+      "date": "Thu, 17 Dec 2026 11:55:00",
       "source": "n.news.naver.com",
-      "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261217.22010005470",
+      "url": "https://www.mk.co.kr/article/12236569",
       "sub": ""
     },
     {
-      "title": "작년 부산기업 성장·수익·안정성 모두 개선",
-      "date": "Wed, 16 Dec 2026 19:07:00",
+      "title": "엄승용 보령시장, 지방정부회의서 섬비엔날레 공동 홍보 건의",
+      "date": "Thu, 17 Dec 2026 11:54:00",
+      "source": "cctimes.kr",
+      "url": "http://www.cctimes.kr/news/articleView.html?idxno=942903",
+      "sub": ""
+    },
+    {
+      "title": "괴산군, 대전~괴산·괴산~제천 고속도로 국가계획 반영",
+      "date": "Thu, 17 Dec 2026 11:48:00",
+      "source": "newstnt.com",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=734621",
+      "sub": ""
+    },
+    {
+      "title": "괴산 광역고속·생활권 탄탄대로",
+      "date": "Thu, 17 Dec 2026 11:48:00",
+      "source": "cctimes.kr",
+      "url": "http://www.cctimes.kr/news/articleView.html?idxno=942890",
+      "sub": ""
+    },
+    {
+      "title": "Chinese court sentences Korean chip engineer to 8 years for espionage",
+      "date": "Thu, 17 Dec 2026 11:45:00",
       "source": "n.news.naver.com",
-      "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261217.22010005339",
+      "url": "https://www.koreajoongangdaily.com/korea/chinese-court-sentences-korean-chip-engineer-to-8-years-for-espionage/13027697",
       "sub": ""
     },
     {
-      "title": "보성군, 제암산 산림자원 활용 ‘웰니스 관광명소’ 도약",
-      "date": "Wed, 16 Dec 2026 19:06:00",
-      "source": "kjdaily.com",
-      "url": "http://www.kjdaily.com/article.php?aid=1797415386695627008",
+      "title": "속초시, 가을 방문객 660만 명, 관광소비 9.7% 증가",
+      "date": "Thu, 17 Dec 2026 11:42:00",
+      "source": "mbceg.co.kr",
+      "url": "https://www.mbceg.co.kr/post/143035",
       "sub": ""
     },
     {
-      "title": "[보험 NOW] DB손보·AXA손보·카카오페이손보·한화생명·푸본현대생명·...",
-      "date": "Wed, 16 Dec 2026 18:50:00",
-      "source": "wikileaks-kr.org",
-      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196383",
-      "sub": ""
-    },
-    {
-      "title": "Lee, Trump prepare for Mar-a-Lago summit on security and investment as G2...",
-      "date": "Wed, 16 Dec 2026 18:47:00",
+      "title": "보훈공단, 제8회 강원혁신도시 공공기관 혁신 우수사례 경진대회",
+      "date": "Thu, 17 Dec 2026 11:42:00",
       "source": "n.news.naver.com",
-      "url": "https://www.koreajoongangdaily.com/korea/lee-trump-prepare-for-maralago-summit-on-security-and-investment-as-g20-wraps-up/13025574",
-      "sub": ""
-    },
-    {
-      "title": "경남도 내년 총 20억원 규모 관광기업 지원",
-      "date": "Wed, 16 Dec 2026 18:38:00",
-      "source": "gndomin.com",
-      "url": "http://www.gndomin.com/news/articleView.html?idxno=501352",
-      "sub": ""
-    },
-    {
-      "title": "(LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: J...",
-      "date": "Wed, 16 Dec 2026 18:35:00",
-      "source": "n.news.naver.com",
-      "url": "https://en.yna.co.kr/view/AEN20261209009151315?input=2106m",
-      "sub": ""
-    },
-    {
-      "title": "광안리 드론라이트쇼, '한국관광의 별' 국무총리상…지역관광 '샛별' 지...",
-      "date": "Wed, 16 Dec 2026 17:28:00",
-      "source": "onews.tv",
-      "url": "https://www.onews.tv/news/articleView.html?idxno=294153",
-      "sub": ""
-    },
-    {
-      "title": "문체부·관광공사, '2026년 한국관광의 별' 10개 선정…첫 국무총리상도",
-      "date": "Wed, 16 Dec 2026 17:28:00",
-      "source": "gukjenews.com",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784180",
+      "url": "https://www.munhwa.com/article/11639388?ref=naver",
       "sub": ""
     }
   ],
   "asset": [
     {
-      "title": "IRS 금리 전 구간 하락…外人 매수에 중단기 위주 강세",
-      "date": "Wed, 16 Dec 2026 19:02:00",
-      "source": "news.einfomax.co.kr",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449954",
+      "title": "美 연준 부의장 \"내년 금리 결정, 에너지 가격·AI 투자가 관건\"",
+      "date": "Thu, 17 Dec 2026 11:49:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.newsis.com/view/NISX20261217_0003912835",
       "sub": ""
     },
     {
-      "title": "[채권-마감] 8개월 만에 3.50% 하회한 국고 3년 금리…경기 둔화 우려",
-      "date": "Wed, 16 Dec 2026 19:00:00",
-      "source": "news.einfomax.co.kr",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449953",
+      "title": "기준금리 올라도 ‘제자리’ 연금보험 이자",
+      "date": "Thu, 17 Dec 2026 11:46:00",
+      "source": "n.news.naver.com",
+      "url": "https://biz.heraldcorp.com/article/10972594?ref=naver",
       "sub": ""
     },
     {
-      "title": "[마감 시황] 코스피, 장중 4,860선 붕괴 위기 딛고 '5천피' 사수...원/달...",
-      "date": "Wed, 16 Dec 2026 18:50:00",
-      "source": "businesskorea.co.kr",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283936",
+      "title": "3.5% 밑돈 국고3년 금리, 전문가들 “과열국면”",
+      "date": "Thu, 17 Dec 2026 11:46:00",
+      "source": "etoday.co.kr",
+      "url": "https://www.etoday.co.kr/news/view/2662157",
       "sub": ""
     },
     {
-      "title": "코스피, 뒷심 발휘해 5000선 수성",
-      "date": "Wed, 16 Dec 2026 18:48:00",
-      "source": "econotelling.com",
-      "url": "https://www.econotelling.com/news/articleView.html?idxno=21931",
+      "title": "코스피, 상승폭 줄여 5130선 등락… 외국인 ‘팔자’ 전환",
+      "date": "Thu, 17 Dec 2026 11:36:00",
+      "source": "n.news.naver.com",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/7DOKJAPAOJDLVP7WOVKIA4OB4A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
       "sub": ""
     },
     {
-      "title": "코스피, 장중 4,800대서 반등 5,000선 사수…코스닥은 1% 하락",
-      "date": "Wed, 16 Dec 2026 18:24:00",
-      "source": "gokorea.kr",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889516",
+      "title": "美 반도체 훈풍에 코스피 2%대 강세… 외인은 오늘도 '팔자'",
+      "date": "Thu, 17 Dec 2026 11:32:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.mt.co.kr/stock/2026/12/17/2026121710504656857",
       "sub": ""
     },
     {
-      "title": "미국 11월 근원 PPI 쇼크 이어 오늘 밤 '소매판매' 발표시간 주목",
-      "date": "Wed, 16 Dec 2026 17:10:00",
-      "source": "gukjenews.com",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784176",
+      "title": "[THE FINANCE] 4000선 추락 vs 1만 돌파…내년 코스피 전망 ‘극과극’ 왜...",
+      "date": "Thu, 17 Dec 2026 11:31:00",
+      "source": "n.news.naver.com",
+      "url": "https://www.dt.co.kr/article/12101149?ref=naver",
+      "sub": ""
+    },
+    {
+      "title": "[위클리오늘] 수출은 버티지만 내수 회복 더뎌…성장과 체감경기 괴리 ...",
+      "date": "Thu, 17 Dec 2026 10:32:00",
+      "source": "weeklytoday.com",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805885",
       "sub": ""
     }
   ],
-  "updated": "2026.12.16 19:09"
+  "updated": "2026.12.17 11:56"
 }
