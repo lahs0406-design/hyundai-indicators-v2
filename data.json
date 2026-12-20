@@ -7955,9 +7955,14 @@
             "d": 18,
             "temp": 0.2,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": -2.3,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 6.3,
+        "avg_temp": 5.9,
         "max_temp": 10.8,
         "total_rain": 120.3,
         "rain_days": 9
@@ -13005,9 +13010,14 @@
             "d": 18,
             "temp": 5.9,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": 6.3,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 11.3,
+        "avg_temp": 11.0,
         "max_temp": 15.8,
         "total_rain": 85.1,
         "rain_days": 11
@@ -18065,9 +18075,14 @@
             "d": 18,
             "temp": 4.7,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": 3.9,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 8.8,
+        "avg_temp": 8.6,
         "max_temp": 13.9,
         "total_rain": 142.6,
         "rain_days": 11
@@ -23125,9 +23140,14 @@
             "d": 18,
             "temp": 0.5,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": -1.9,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 6.5,
+        "avg_temp": 6.1,
         "max_temp": 11.1,
         "total_rain": 117.7,
         "rain_days": 8
@@ -28185,9 +28205,14 @@
             "d": 18,
             "temp": 3.9,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": 2.4,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 9.5,
+        "avg_temp": 9.1,
         "max_temp": 16.3,
         "total_rain": 116.1,
         "rain_days": 12
@@ -33245,9 +33270,14 @@
             "d": 18,
             "temp": 2.7,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": 0.3,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.8,
+        "avg_temp": 7.4,
         "max_temp": 13.6,
         "total_rain": 123.4,
         "rain_days": 12
@@ -38305,9 +38335,14 @@
             "d": 18,
             "temp": 5.9,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": 4.5,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 9.9,
+        "avg_temp": 9.7,
         "max_temp": 16.0,
         "total_rain": 123.9,
         "rain_days": 11
@@ -43365,9 +43400,14 @@
             "d": 18,
             "temp": 3.2,
             "rain": 0.0
+          },
+          {
+            "d": 19,
+            "temp": 0.4,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 8.0,
+        "avg_temp": 7.6,
         "max_temp": 14.1,
         "total_rain": 113.7,
         "rain_days": 12
