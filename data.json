@@ -13075,9 +13075,14 @@
             "d": 25,
             "temp": 4.9,
             "rain": 3.4
+          },
+          {
+            "d": 26,
+            "temp": -2.9,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 9.7,
+        "avg_temp": 9.2,
         "max_temp": 15.8,
         "total_rain": 93.2,
         "rain_days": 15
@@ -18170,9 +18175,14 @@
             "d": 25,
             "temp": 3.6,
             "rain": 1.1
+          },
+          {
+            "d": 26,
+            "temp": -4.5,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.3,
+        "avg_temp": 6.9,
         "max_temp": 13.9,
         "total_rain": 146.3,
         "rain_days": 15
@@ -23264,6 +23274,11 @@
           {
             "d": 25,
             "temp": -1.7,
+            "rain": 0.0
+          },
+          {
+            "d": 26,
+            "temp": null,
             "rain": 0.0
           }
         ],
@@ -28360,12 +28375,17 @@
             "d": 25,
             "temp": 2.7,
             "rain": 1.4
+          },
+          {
+            "d": 26,
+            "temp": -4.2,
+            "rain": 1.7
           }
         ],
-        "avg_temp": 7.9,
+        "avg_temp": 7.4,
         "max_temp": 16.3,
-        "total_rain": 118.0,
-        "rain_days": 14
+        "total_rain": 119.7,
+        "rain_days": 15
       }
     },
     "daejeon": {
@@ -33455,12 +33475,17 @@
             "d": 25,
             "temp": 1.1,
             "rain": 0.0
+          },
+          {
+            "d": 26,
+            "temp": -6.9,
+            "rain": 0.2
           }
         ],
-        "avg_temp": 6.1,
+        "avg_temp": 5.6,
         "max_temp": 13.6,
-        "total_rain": 123.7,
-        "rain_days": 13
+        "total_rain": 123.9,
+        "rain_days": 14
       }
     },
     "ulsan": {
@@ -38550,9 +38575,14 @@
             "d": 25,
             "temp": 4.0,
             "rain": 2.9
+          },
+          {
+            "d": 26,
+            "temp": -4.2,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 8.3,
+        "avg_temp": 7.8,
         "max_temp": 16.0,
         "total_rain": 137.3,
         "rain_days": 15
@@ -43645,9 +43675,14 @@
             "d": 25,
             "temp": 0.9,
             "rain": 0.3
+          },
+          {
+            "d": 26,
+            "temp": -7.1,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 6.4,
+        "avg_temp": 5.9,
         "max_temp": 14.1,
         "total_rain": 114.1,
         "rain_days": 14
