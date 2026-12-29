@@ -499,10 +499,6 @@
   ],
   "kospi": [
     {
-      "ym": "20250509",
-      "val": 2577.27
-    },
-    {
       "ym": "20250512",
       "val": 2607.33
     },
@@ -2097,6 +2093,10 @@
     {
       "ym": "20261224",
       "val": 5246.43
+    },
+    {
+      "ym": "20261228",
+      "val": 5139.09
     }
   ],
   "houseprice": [
@@ -8000,12 +8000,17 @@
             "d": 27,
             "temp": -6.0,
             "rain": 0.6
+          },
+          {
+            "d": 28,
+            "temp": 0.3,
+            "rain": 0.2
           }
         ],
-        "avg_temp": 4.4,
+        "avg_temp": 4.2,
         "max_temp": 10.8,
-        "total_rain": 121.0,
-        "rain_days": 11
+        "total_rain": 121.2,
+        "rain_days": 12
       }
     },
     "busan": {
@@ -13095,9 +13100,14 @@
             "d": 27,
             "temp": -1.8,
             "rain": 0.0
+          },
+          {
+            "d": 28,
+            "temp": 4.2,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 8.8,
+        "avg_temp": 8.7,
         "max_temp": 15.8,
         "total_rain": 93.2,
         "rain_days": 15
@@ -18200,12 +18210,17 @@
             "d": 27,
             "temp": -3.1,
             "rain": 0.0
+          },
+          {
+            "d": 28,
+            "temp": 1.1,
+            "rain": 0.3
           }
         ],
-        "avg_temp": 6.5,
+        "avg_temp": 6.3,
         "max_temp": 13.9,
-        "total_rain": 146.3,
-        "rain_days": 15
+        "total_rain": 146.6,
+        "rain_days": 16
       }
     },
     "incheon": {
@@ -23305,12 +23320,17 @@
             "d": 27,
             "temp": -4.3,
             "rain": 2.1
+          },
+          {
+            "d": 28,
+            "temp": 0.7,
+            "rain": 0.1
           }
         ],
-        "avg_temp": 4.7,
+        "avg_temp": 4.5,
         "max_temp": 11.1,
-        "total_rain": 120.1,
-        "rain_days": 10
+        "total_rain": 120.2,
+        "rain_days": 11
       }
     },
     "gwangju": {
@@ -28410,9 +28430,14 @@
             "d": 27,
             "temp": -3.4,
             "rain": 1.3
+          },
+          {
+            "d": 28,
+            "temp": 2.5,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.0,
+        "avg_temp": 6.8,
         "max_temp": 16.3,
         "total_rain": 121.0,
         "rain_days": 16
@@ -33515,9 +33540,14 @@
             "d": 27,
             "temp": -4.4,
             "rain": 0.0
+          },
+          {
+            "d": 28,
+            "temp": 1.0,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 5.3,
+        "avg_temp": 5.1,
         "max_temp": 13.6,
         "total_rain": 123.9,
         "rain_days": 14
@@ -38615,9 +38645,19 @@
             "d": 26,
             "temp": -4.2,
             "rain": 0.0
+          },
+          {
+            "d": 27,
+            "temp": -2.6,
+            "rain": 0.0
+          },
+          {
+            "d": 28,
+            "temp": 1.6,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 7.8,
+        "avg_temp": 7.2,
         "max_temp": 16.0,
         "total_rain": 137.3,
         "rain_days": 15
@@ -43715,9 +43755,19 @@
             "d": 26,
             "temp": -7.1,
             "rain": 0.0
+          },
+          {
+            "d": 27,
+            "temp": -4.5,
+            "rain": 0.0
+          },
+          {
+            "d": 28,
+            "temp": 0.5,
+            "rain": 0.0
           }
         ],
-        "avg_temp": 5.9,
+        "avg_temp": 5.3,
         "max_temp": 14.1,
         "total_rain": 114.1,
         "rain_days": 14
